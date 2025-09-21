@@ -1,0 +1,30 @@
+{
+  "name": "godrej-cms-backend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Strapi CMS backend for Godrej blog website",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi"
+  },
+  "dependencies": {
+    "@strapi/strapi": "4.15.5",
+    "@strapi/plugin-users-permissions": "4.15.5",
+    "@strapi/plugin-i18n": "4.15.5",
+    "@strapi/plugin-cloud": "4.15.5",
+    "better-sqlite3": "8.6.0"
+  },
+  "author": {
+    "name": "Your Name"
+  },
+  "strapi": {
+    "uuid": "godrej-cms-uuid"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=20.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT"
+}
